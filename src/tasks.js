@@ -3,6 +3,10 @@ export function openCount(tasks) {
   return tasks.filter(task => !task.done).length;
 }
 
+export function doneCount(tasks) {
+  return tasks.filter(task => task.done).length;
+}
+
 export function hasOpen(tasks) {
   return tasks.some(task => !task.done);
 }
